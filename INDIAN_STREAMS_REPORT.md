@@ -1,6 +1,6 @@
 # Indian Stream Sync Report
 
-**Generated:** 2026-11-28 11:25 UTC
+**Generated:** 2026-11-29 11:34 UTC
 **Validation:** enabled (HEAD-checked)
 
 - **Updated:** 71
@@ -15,7 +15,7 @@
 | aajtak | UPDATED | exact:AajTak.in+fuzzy-title | 7 | 7 | 8 | 8 |
 | abp-news | UPDATED | exact:ABPNews.in+fuzzy-title+fuzzy-title | 13 | 7 | 8 | 8 |
 | india-tv | UPDATED | exact:IndiaTV.in+fuzzy-title+fuzzy-title | 8 | 7 | 8 | 8 |
-| news18-india | UPDATED | exact:News18India.in+fuzzy-title+fuzzy-title | 6 | 5 | 8 | 8 |
+| news18-india | UPDATED | exact:News18India.in+fuzzy-title+fuzzy-title | 6 | 6 | 8 | 8 |
 | zee-news | UPDATED | exact:ZeeNews.in+fuzzy-title+fuzzy-title | 8 | 6 | 8 | 8 |
 | republic-bharat | UPDATED | exact:RepublicBharat.in+fuzzy-title+fuzzy-title | 11 | 7 | 8 | 8 |
 | tv9-bharatvarsh | UPDATED | exact:TV9Bharatvarsh.in+fuzzy-title+fuzzy-title | 9 | 7 | 8 | 8 |
@@ -31,7 +31,7 @@
 | sun-news | UPDATED | fuzzy-title+fuzzy-title+fuzzy-title | 4 | 3 | 8 | 8 |
 | thanthi-tv | UPDATED | exact:ThanthiTV.in+fuzzy-title+fuzzy-title | 7 | 6 | 8 | 8 |
 | polimer-news | UPDATED | exact:PolimerNews.in+fuzzy-title+fuzzy-title | 12 | 7 | 8 | 8 |
-| sun-tv | UPDATED | fuzzy-title+fuzzy-title+fuzzy-title | 5 | 3 | 8 | 8 |
+| sun-tv | UPDATED | fuzzy-title+fuzzy-title+fuzzy-title | 5 | 4 | 8 | 8 |
 | zee-tamil | UPDATED | exact:ZeeTamil.in | 1 | 1 | 4 | 4 |
 | ktv | UPDATED | fuzzy-title+fuzzy-title+fuzzy-title | 3 | 3 | 6 | 6 |
 | sun-music | UPDATED | fuzzy-title+fuzzy-title+fuzzy-title | 6 | 4 | 8 | 8 |
@@ -47,9 +47,9 @@
 | manorama-news | UPDATED | exact:ManoramaNews.in+fuzzy-title+fuzzy-title | 16 | 7 | 8 | 8 |
 | mathrubhumi-news | UPDATED | exact:MathrubhumiNews.in | 4 | 3 | 6 | 6 |
 | asianet | UPDATED | exact:Asianet.in+fuzzy-title+fuzzy-title | 6 | 5 | 8 | 8 |
-| surya-tv | UPDATED | fuzzy-title+fuzzy-title+fuzzy-title | 4 | 2 | 8 | 8 |
+| surya-tv | UPDATED | fuzzy-title+fuzzy-title+fuzzy-title | 4 | 3 | 8 | 8 |
 | mazhavil | UPDATED | exact:MazhavilManorama.in | 9 | 7 | 8 | 8 |
-| flowers-tv | UPDATED | fuzzy-title+fuzzy-title+fuzzy-title | 8 | 7 | 8 | 8 |
+| flowers-tv | UPDATED | fuzzy-title+fuzzy-title+fuzzy-title | 8 | 6 | 8 | 8 |
 | tv9-kannada | UPDATED | exact:TV9Kannada.in+fuzzy-title+fuzzy-title | 11 | 7 | 8 | 8 |
 | public-tv | UPDATED | exact:PublicTV.in+fuzzy-title+fuzzy-title | 11 | 7 | 8 | 8 |
 | udaya-tv | UPDATED | fuzzy-title+fuzzy-title+fuzzy-title | 4 | 3 | 8 | 8 |
@@ -77,7 +77,7 @@
 | dd-sports | UPDATED | exact:DDSports.in | 8 | 7 | 8 | 8 |
 | aastha | UPDATED | exact:Aastha.in+fuzzy-title+fuzzy-title+fuzzy-title | 21 | 7 | 8 | 8 |
 | sanskar | UPDATED | alt:SanskarTV.in+fuzzy-title+fuzzy-title+fuzzy-title | 6 | 6 | 7 | 7 |
-| shubh-tv | UPDATED | exact:ShubhTV.in+fuzzy-title+fuzzy-title | 7 | 5 | 8 | 8 |
+| shubh-tv | UPDATED | exact:ShubhTV.in+fuzzy-title+fuzzy-title | 7 | 6 | 8 | 8 |
 | pogo | UPDATED | fuzzy-title | 1 | 1 | 8 | 8 |
 | cartoon-network | UPDATED | fuzzy-title+fuzzy-title+fuzzy-title | 3 | 3 | 8 | 8 |
 | nick-india | UPDATED | fuzzy-title+fuzzy-title+fuzzy-title | 3 | 2 | 8 | 8 |
