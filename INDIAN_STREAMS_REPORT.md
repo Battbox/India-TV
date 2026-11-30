@@ -1,6 +1,6 @@
 # Indian Stream Sync Report
 
-**Generated:** 2026-11-29 11:34 UTC
+**Generated:** 2026-11-30 13:00 UTC
 **Validation:** enabled (HEAD-checked)
 
 - **Updated:** 71
@@ -27,7 +27,7 @@
 | zee-bollywood | UPDATED | fuzzy-title+fuzzy-title+fuzzy-title | 3 | 1 | 7 | 7 |
 | 9xm | UPDATED | exact:9XM.in | 4 | 4 | 8 | 8 |
 | mtv-beats | UPDATED | fuzzy-title | 2 | 2 | 3 | 3 |
-| b4u-music | UPDATED | exact:B4UMusic.in+fuzzy-title+fuzzy-title | 10 | 7 | 8 | 8 |
+| b4u-music | UPDATED | exact:B4UMusic.in+fuzzy-title+fuzzy-title | 10 | 6 | 8 | 8 |
 | sun-news | UPDATED | fuzzy-title+fuzzy-title+fuzzy-title | 4 | 3 | 8 | 8 |
 | thanthi-tv | UPDATED | exact:ThanthiTV.in+fuzzy-title+fuzzy-title | 7 | 6 | 8 | 8 |
 | polimer-news | UPDATED | exact:PolimerNews.in+fuzzy-title+fuzzy-title | 12 | 7 | 8 | 8 |
@@ -49,7 +49,7 @@
 | asianet | UPDATED | exact:Asianet.in+fuzzy-title+fuzzy-title | 6 | 5 | 8 | 8 |
 | surya-tv | UPDATED | fuzzy-title+fuzzy-title+fuzzy-title | 4 | 3 | 8 | 8 |
 | mazhavil | UPDATED | exact:MazhavilManorama.in | 9 | 7 | 8 | 8 |
-| flowers-tv | UPDATED | fuzzy-title+fuzzy-title+fuzzy-title | 8 | 6 | 8 | 8 |
+| flowers-tv | UPDATED | fuzzy-title+fuzzy-title+fuzzy-title | 8 | 7 | 8 | 8 |
 | tv9-kannada | UPDATED | exact:TV9Kannada.in+fuzzy-title+fuzzy-title | 11 | 7 | 8 | 8 |
 | public-tv | UPDATED | exact:PublicTV.in+fuzzy-title+fuzzy-title | 11 | 7 | 8 | 8 |
 | udaya-tv | UPDATED | fuzzy-title+fuzzy-title+fuzzy-title | 4 | 3 | 8 | 8 |
@@ -68,7 +68,7 @@
 | ndtv-247 | UPDATED | exact:NDTV24x7.in+fuzzy-title+fuzzy-title | 6 | 6 | 8 | 8 |
 | india-today | UPDATED | exact:IndiaToday.in+fuzzy-title+fuzzy-title | 12 | 7 | 8 | 8 |
 | republic-tv | UPDATED | exact:RepublicTV.in+fuzzy-title+fuzzy-title | 11 | 7 | 8 | 8 |
-| mirror-now | UPDATED | exact:MirrorNow.in | 3 | 3 | 4 | 4 |
+| mirror-now | UPDATED | exact:MirrorNow.in | 3 | 2 | 4 | 4 |
 | wion | UPDATED | exact:WION.in+fuzzy-title | 12 | 7 | 8 | 8 |
 | cnn-news18 | UPDATED | exact:CNNNews18.in | 1 | 1 | 3 | 3 |
 | times-now | UPDATED | exact:TimesNow.in+fuzzy-title+fuzzy-title | 8 | 5 | 8 | 8 |
