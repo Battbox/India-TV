@@ -1,11 +1,11 @@
 # Indian Stream Sync Report
 
-**Generated:** 2026-12-07 12:45 UTC
+**Generated:** 2026-12-08 14:01 UTC
 **Validation:** enabled (HEAD-checked)
 
-- **Updated:** 71
+- **Updated:** 70
 - **Kept old (no fresh streams found):** 0
-- **Completely dead (no streams anywhere):** 0
+- **Completely dead (no streams anywhere):** 1
 
 ## Per-channel detail
 
@@ -32,9 +32,9 @@
 | thanthi-tv | UPDATED | exact:ThanthiTV.in+fuzzy-title+fuzzy-title | 7 | 6 | 8 | 8 |
 | polimer-news | UPDATED | exact:PolimerNews.in+fuzzy-title+fuzzy-title | 12 | 7 | 8 | 8 |
 | sun-tv | UPDATED | fuzzy-title+fuzzy-title+fuzzy-title | 5 | 4 | 8 | 8 |
-| zee-tamil | UPDATED | fuzzy-title | 1 | 1 | 5 | 5 |
+| zee-tamil | ALL_DEAD | fuzzy-title | 1 | 0 | 5 | 5 |
 | ktv | UPDATED | fuzzy-title+fuzzy-title+fuzzy-title | 3 | 3 | 6 | 6 |
-| sun-music | UPDATED | fuzzy-title+fuzzy-title+fuzzy-title | 6 | 4 | 8 | 8 |
+| sun-music | UPDATED | fuzzy-title+fuzzy-title+fuzzy-title | 9 | 7 | 8 | 8 |
 | raj-tv | UPDATED | exact:RajTV.in+fuzzy-title+fuzzy-title+fuzzy-title | 4 | 3 | 6 | 6 |
 | tv9-telugu | UPDATED | exact:TV9Telugu.in+fuzzy-title+fuzzy-title | 9 | 7 | 8 | 8 |
 | abn-telugu | UPDATED | fuzzy-title+fuzzy-title | 5 | 4 | 8 | 8 |
@@ -54,9 +54,9 @@
 | public-tv | UPDATED | exact:PublicTV.in+fuzzy-title+fuzzy-title | 11 | 7 | 8 | 8 |
 | udaya-tv | UPDATED | fuzzy-title+fuzzy-title+fuzzy-title | 4 | 3 | 8 | 8 |
 | zee-kannada | UPDATED | exact:ZeeKannada.in+fuzzy-title+fuzzy-title | 5 | 5 | 8 | 8 |
-| zee-bangla | UPDATED | exact:ZeeBangla.in+fuzzy-title+fuzzy-title | 8 | 7 | 8 | 8 |
+| zee-bangla | UPDATED | exact:ZeeBangla.in+fuzzy-title+fuzzy-title | 8 | 6 | 8 | 8 |
 | colors-bangla | UPDATED | fuzzy-title | 1 | 1 | 8 | 8 |
-| sun-bangla | UPDATED | fuzzy-title+fuzzy-title+fuzzy-title | 4 | 3 | 8 | 8 |
+| sun-bangla | UPDATED | fuzzy-title+fuzzy-title+fuzzy-title | 4 | 2 | 8 | 8 |
 | abp-ananda | UPDATED | exact:ABPAnanda.in+fuzzy-title+fuzzy-title | 7 | 7 | 8 | 8 |
 | zee-marathi | UPDATED | exact:ZeeMarathi.in+fuzzy-title+fuzzy-title | 7 | 5 | 8 | 8 |
 | abp-majha | UPDATED | exact:ABPMajha.in+fuzzy-title | 7 | 7 | 8 | 8 |
