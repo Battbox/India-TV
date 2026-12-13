@@ -1,6 +1,6 @@
 # Indian Stream Sync Report
 
-**Generated:** 2026-12-12 17:48 UTC
+**Generated:** 2026-12-13 17:05 UTC
 **Validation:** enabled (HEAD-checked)
 
 - **Updated:** 70
@@ -15,7 +15,7 @@
 | aajtak | UPDATED | exact:AajTak.in+fuzzy-title | 7 | 7 | 8 | 8 |
 | abp-news | UPDATED | exact:ABPNews.in+fuzzy-title+fuzzy-title | 13 | 7 | 8 | 8 |
 | india-tv | UPDATED | exact:IndiaTV.in+fuzzy-title+fuzzy-title | 8 | 7 | 8 | 8 |
-| news18-india | UPDATED | exact:News18India.in+fuzzy-title+fuzzy-title | 6 | 5 | 8 | 8 |
+| news18-india | UPDATED | exact:News18India.in+fuzzy-title+fuzzy-title | 6 | 6 | 8 | 8 |
 | zee-news | UPDATED | exact:ZeeNews.in+fuzzy-title+fuzzy-title | 8 | 6 | 8 | 8 |
 | republic-bharat | UPDATED | exact:RepublicBharat.in+fuzzy-title+fuzzy-title | 11 | 7 | 8 | 8 |
 | tv9-bharatvarsh | UPDATED | exact:TV9Bharatvarsh.in+fuzzy-title+fuzzy-title | 9 | 7 | 8 | 8 |
@@ -27,14 +27,14 @@
 | zee-bollywood | UPDATED | fuzzy-title+fuzzy-title+fuzzy-title | 3 | 1 | 7 | 7 |
 | 9xm | UPDATED | exact:9XM.in | 4 | 4 | 8 | 8 |
 | mtv-beats | UPDATED | fuzzy-title | 2 | 2 | 3 | 3 |
-| b4u-music | UPDATED | exact:B4UMusic.in+fuzzy-title+fuzzy-title | 9 | 6 | 8 | 8 |
+| b4u-music | UPDATED | exact:B4UMusic.in+fuzzy-title+fuzzy-title | 8 | 6 | 8 | 8 |
 | sun-news | UPDATED | fuzzy-title+fuzzy-title+fuzzy-title | 4 | 3 | 8 | 8 |
 | thanthi-tv | UPDATED | exact:ThanthiTV.in+fuzzy-title+fuzzy-title | 7 | 6 | 8 | 8 |
 | polimer-news | UPDATED | exact:PolimerNews.in+fuzzy-title+fuzzy-title | 12 | 7 | 8 | 8 |
 | sun-tv | UPDATED | fuzzy-title+fuzzy-title+fuzzy-title | 5 | 4 | 8 | 8 |
 | zee-tamil | ALL_DEAD | fuzzy-title | 1 | 0 | 5 | 5 |
 | ktv | UPDATED | fuzzy-title+fuzzy-title+fuzzy-title | 3 | 3 | 6 | 6 |
-| sun-music | UPDATED | fuzzy-title+fuzzy-title+fuzzy-title | 8 | 6 | 8 | 8 |
+| sun-music | UPDATED | fuzzy-title+fuzzy-title+fuzzy-title | 11 | 7 | 8 | 8 |
 | raj-tv | UPDATED | exact:RajTV.in+fuzzy-title+fuzzy-title+fuzzy-title | 4 | 3 | 6 | 6 |
 | tv9-telugu | UPDATED | exact:TV9Telugu.in+fuzzy-title+fuzzy-title | 9 | 7 | 8 | 8 |
 | abn-telugu | UPDATED | fuzzy-title+fuzzy-title | 5 | 4 | 8 | 8 |
@@ -47,9 +47,9 @@
 | manorama-news | UPDATED | exact:ManoramaNews.in+fuzzy-title+fuzzy-title | 16 | 7 | 8 | 8 |
 | mathrubhumi-news | UPDATED | exact:MathrubhumiNews.in | 4 | 3 | 6 | 6 |
 | asianet | UPDATED | exact:Asianet.in+fuzzy-title+fuzzy-title | 6 | 5 | 8 | 8 |
-| surya-tv | UPDATED | fuzzy-title+fuzzy-title+fuzzy-title | 5 | 4 | 8 | 8 |
+| surya-tv | UPDATED | fuzzy-title+fuzzy-title+fuzzy-title | 5 | 3 | 8 | 8 |
 | mazhavil | UPDATED | exact:MazhavilManorama.in | 9 | 7 | 8 | 8 |
-| flowers-tv | UPDATED | fuzzy-title+fuzzy-title+fuzzy-title | 8 | 6 | 8 | 8 |
+| flowers-tv | UPDATED | fuzzy-title+fuzzy-title+fuzzy-title | 8 | 5 | 8 | 8 |
 | tv9-kannada | UPDATED | exact:TV9Kannada.in+fuzzy-title+fuzzy-title | 11 | 7 | 8 | 8 |
 | public-tv | UPDATED | exact:PublicTV.in+fuzzy-title+fuzzy-title | 11 | 7 | 8 | 8 |
 | udaya-tv | UPDATED | fuzzy-title+fuzzy-title+fuzzy-title | 4 | 3 | 8 | 8 |
@@ -65,7 +65,7 @@
 | pitaara | UPDATED | alt:Pitaara.in+fuzzy-title | 11 | 7 | 8 | 8 |
 | chardikla | UPDATED | exact:ChardiklaTimeTV.in+fuzzy-title+fuzzy-title | 11 | 7 | 8 | 8 |
 | 9x-tashan | UPDATED | exact:9XTashan.in | 9 | 7 | 8 | 8 |
-| ndtv-247 | UPDATED | exact:NDTV24x7.in+fuzzy-title+fuzzy-title | 6 | 5 | 8 | 8 |
+| ndtv-247 | UPDATED | exact:NDTV24x7.in+fuzzy-title+fuzzy-title | 6 | 6 | 8 | 8 |
 | india-today | UPDATED | exact:IndiaToday.in+fuzzy-title+fuzzy-title | 12 | 7 | 8 | 8 |
 | republic-tv | UPDATED | exact:RepublicTV.in+fuzzy-title+fuzzy-title | 11 | 7 | 8 | 8 |
 | mirror-now | UPDATED | exact:MirrorNow.in | 3 | 3 | 4 | 4 |
