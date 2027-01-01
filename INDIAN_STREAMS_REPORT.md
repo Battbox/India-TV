@@ -1,6 +1,6 @@
 # Indian Stream Sync Report
 
-**Generated:** 2026-12-31 10:15 UTC
+**Generated:** 2027-01-01 10:45 UTC
 **Validation:** enabled (HEAD-checked)
 
 - **Updated:** 70
@@ -18,7 +18,7 @@
 | news18-india | UPDATED | exact:News18India.in+fuzzy-title+fuzzy-title | 6 | 5 | 8 | 8 |
 | zee-news | UPDATED | exact:ZeeNews.in+fuzzy-title+fuzzy-title | 9 | 7 | 8 | 8 |
 | republic-bharat | UPDATED | exact:RepublicBharat.in+fuzzy-title+fuzzy-title | 11 | 7 | 8 | 8 |
-| tv9-bharatvarsh | UPDATED | exact:TV9Bharatvarsh.in+fuzzy-title+fuzzy-title | 9 | 7 | 8 | 8 |
+| tv9-bharatvarsh | UPDATED | exact:TV9Bharatvarsh.in+fuzzy-title+fuzzy-title | 8 | 7 | 8 | 8 |
 | zee-tv | UPDATED | fuzzy-title+fuzzy-title+fuzzy-title | 3 | 3 | 8 | 8 |
 | sab-tv | UPDATED | fuzzy-title+fuzzy-title+fuzzy-title | 4 | 2 | 8 | 8 |
 | colors-tv | UPDATED | exact:Colors.in+fuzzy-title+fuzzy-title | 4 | 4 | 8 | 8 |
@@ -49,12 +49,12 @@
 | asianet | UPDATED | exact:Asianet.in+fuzzy-title+fuzzy-title | 6 | 5 | 8 | 8 |
 | surya-tv | UPDATED | fuzzy-title+fuzzy-title+fuzzy-title | 5 | 3 | 8 | 8 |
 | mazhavil | UPDATED | exact:MazhavilManorama.in | 9 | 7 | 8 | 8 |
-| flowers-tv | UPDATED | fuzzy-title+fuzzy-title+fuzzy-title | 7 | 6 | 8 | 8 |
+| flowers-tv | UPDATED | fuzzy-title+fuzzy-title+fuzzy-title | 7 | 5 | 8 | 8 |
 | tv9-kannada | UPDATED | exact:TV9Kannada.in+fuzzy-title+fuzzy-title | 11 | 7 | 8 | 8 |
 | public-tv | UPDATED | exact:PublicTV.in+fuzzy-title+fuzzy-title | 11 | 7 | 8 | 8 |
 | udaya-tv | UPDATED | fuzzy-title+fuzzy-title+fuzzy-title | 4 | 3 | 8 | 8 |
 | zee-kannada | UPDATED | exact:ZeeKannada.in+fuzzy-title+fuzzy-title | 5 | 4 | 8 | 8 |
-| zee-bangla | UPDATED | exact:ZeeBangla.in+fuzzy-title+fuzzy-title | 8 | 6 | 8 | 8 |
+| zee-bangla | UPDATED | exact:ZeeBangla.in+fuzzy-title+fuzzy-title | 8 | 5 | 8 | 8 |
 | colors-bangla | UPDATED | fuzzy-title | 1 | 1 | 8 | 8 |
 | sun-bangla | UPDATED | fuzzy-title+fuzzy-title+fuzzy-title | 3 | 2 | 8 | 8 |
 | abp-ananda | UPDATED | exact:ABPAnanda.in+fuzzy-title+fuzzy-title | 7 | 7 | 8 | 8 |
@@ -79,9 +79,9 @@
 | sanskar | UPDATED | alt:SanskarTV.in+fuzzy-title+fuzzy-title | 5 | 5 | 7 | 7 |
 | shubh-tv | UPDATED | exact:ShubhTV.in+fuzzy-title+fuzzy-title | 7 | 6 | 8 | 8 |
 | pogo | UPDATED | fuzzy-title | 1 | 1 | 8 | 8 |
-| cartoon-network | UPDATED | fuzzy-title+fuzzy-title+fuzzy-title | 7 | 7 | 8 | 8 |
+| cartoon-network | UPDATED | fuzzy-title+fuzzy-title+fuzzy-title | 7 | 6 | 8 | 8 |
 | nick-india | UPDATED | fuzzy-title+fuzzy-title+fuzzy-title | 3 | 3 | 8 | 8 |
-| disney-india | UPDATED | fuzzy-title+fuzzy-title+fuzzy-title | 10 | 5 | 8 | 8 |
+| disney-india | UPDATED | fuzzy-title+fuzzy-title+fuzzy-title | 11 | 3 | 8 | 8 |
 
 ## Legend
 
